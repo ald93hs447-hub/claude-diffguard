@@ -19,7 +19,7 @@
 ## Quick Start
 
 ```bash
-git clone [https://github.com/ald93hs447-hub/claude-diffguard.git](https://github.com/ald93hs447-hub/claude-diffguard.git)
+git clone https://github.com/ald93hs447-hub/claude-diffguard.git
 cd claude-diffguard
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
